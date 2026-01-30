@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hi, I’m Bhupendra Bhatta
 
-<!--
-**BhupendraBhatta-Outcode/BhupendraBhatta-Outcode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Full-Stack Developer | React.js | TypeScript | TailwindCSS | Prisma | TanStack
 
-Here are some ideas to get you started:
+I’m a software engineer building **modern, responsive, and scalable web applications** using the latest tools in the React ecosystem.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tech Stack
+
+- **Frontend:** React, TypeScript, TailwindCSS, Shadcn UI, Radix UI
+- **Backend / DB:** NOde, Prisma, PostgreSQL, MongoDB  
+- **Dev Tools:** Vite, TanStack DevTools, Vitest,  
+
+---
+
