@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Bhupendra Bhatta
 
-### 💻 Full-Stack Developer | React.js | TypeScript | TailwindCSS | Prisma | TanStack
+### 💻 Full-Stack Developer | React.js | TypeScript | Node
 
 I’m a software engineer building **modern, responsive, and scalable web applications** using the latest tools in the React ecosystem.
 
@@ -9,7 +9,7 @@ I’m a software engineer building **modern, responsive, and scalable web applic
 ## 🚀 Tech Stack
 
 - **Frontend:** React, TypeScript, TailwindCSS, Shadcn UI, Radix UI
-- **Backend / DB:** NOde, Prisma, PostgreSQL, MongoDB  
+- **Backend / DB:** Node, Prisma, PostgreSQL, MongoDB  
 - **Dev Tools:** Vite, TanStack DevTools, Vitest,  
 
 ---
